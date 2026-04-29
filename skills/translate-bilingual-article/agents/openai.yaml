@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilingual Article Translator"
+  short_description: "Translate English Markdown into bilingual articles"
+  default_prompt: "Use $translate-bilingual-article to translate this English Markdown article into a bilingual Chinese-English version while preserving its format."
